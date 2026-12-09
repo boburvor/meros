@@ -1,0 +1,28 @@
+{
+  "name": "meros-ai",
+  "version": "2.3.3",
+  "description": "Meros-AI — Uzbekistan Heritage Guide: Gemini-powered scanner, concierge, routes, passport. Express + SQLite, real auth and admin panel.",
+  "private": true,
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
+    "test:e2e": "node test/e2e/admin-voice.e2e.js && node test/e2e/experience.e2e.js && node test/e2e/landing.e2e.js && node test/e2e/photos-routes.e2e.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  },
+  "dependencies": {
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

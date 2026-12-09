@@ -1,0 +1,23 @@
+# Render.com Blueprint — "New > Blueprint" va shu repozitoriyani tanlang.
+# Eslatma: persistent disk pullik (Starter) rejada ishlaydi; disksiz hisoblar redeploydan keyin o'chadi.
+services:
+  - type: web
+    name: meros-ai
+    runtime: node
+    plan: starter
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 22.13.0
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: DATA_DIR
+        value: /var/data
+      - key: ADMIN_EMAIL
+        sync: false
+    disk:
+      name: meros-data
+      mountPath: /var/data
+      sizeGB: 1

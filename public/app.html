@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Meros-AI — Uzbekistan Heritage Guide</title>
+<meta name="description" content="Meros-AI: scan a monument, chat with an AI guide, build a route and collect stamps in your heritage passport — in Uzbek, English and Russian.">
+<meta name="theme-color" content="#0F2942">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Meros-AI — Uzbekistan Heritage Guide">
+<meta property="og:description" content="Scan a monument, hear its story, plan your route across Uzbekistan.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://en.wikipedia.org" crossorigin>
+<link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="/" title="Meros-AI"><i>◈</i><span>Meros<b>-AI</b></span></a>
+  <div class="sp"></div>
+  <div class="lang" id="lang">
+    <button data-l="uz">UZ</button><button data-l="en">EN</button><button data-l="ru">RU</button>
+  </div>
+  <button class="iconbtn" id="userBtn" title="Account" aria-label="Account"></button>
+</header>
+
+<nav class="side" id="side"></nav>
+<main><div class="wrap" id="view"></div></main>
+<nav class="bottom" id="bottom"></nav>
+
+<div id="player">
+  <button class="pp" id="ppBtn" aria-label="play"></button>
+  <div class="meta"><b id="plTitle"></b><div class="viz" id="viz"></div></div>
+  <button class="spd" id="spdBtn">1x</button>
+  <button class="xbtn" id="plClose" aria-label="close">✕</button>
+</div>
+
+<div id="toasts"></div>
+
+<div class="modal" id="authModal"><div class="box" id="authBox"></div></div>
+
+<div class="modal" id="camModal"><div class="box">
+  <video id="cam" autoplay playsinline muted></video>
+  <div style="display:flex;gap:10px;margin-top:14px">
+    <button class="btn gold" id="camShot" style="flex:1">📸</button>
+    <button class="btn ghost" id="camClose">✕</button>
+  </div>
+</div></div>
+
+<script src="/js/wikidirect.js"></script>
+<script src="/js/routes-data.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

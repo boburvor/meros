@@ -1,0 +1,9 @@
+{
+  "name": "Meros-AI — Uzbekistan Heritage Guide",
+  "short_name": "Meros-AI",
+  "start_url": "/app",
+  "display": "standalone",
+  "background_color": "#FAF6EE",
+  "theme_color": "#0F2942",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
